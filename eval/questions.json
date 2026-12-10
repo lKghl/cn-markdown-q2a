@@ -1,0 +1,388 @@
+[
+  {
+    "id": 1,
+    "category": "直接提问",
+    "question": "本科生借普通图书的期限是多久？",
+    "expected_answer": "每册借期 30 天",
+    "expected_source": {
+      "file": "示例-图书馆.md",
+      "heading": "借阅期限"
+    },
+    "pair_id": 1
+  },
+  {
+    "id": 2,
+    "category": "直接提问",
+    "question": "普通图书满足什么条件可以续借，续借多久？",
+    "expected_answer": "没有其他读者预约时，可以续借一次，续借期为 15 天",
+    "expected_source": {
+      "file": "示例-图书馆.md",
+      "heading": "借阅期限"
+    },
+    "pair_id": 2
+  },
+  {
+    "id": 3,
+    "category": "直接提问",
+    "question": "本科生最多可以同时借多少册普通图书？",
+    "expected_answer": "最多同时借 10 册",
+    "expected_source": {
+      "file": "示例-图书馆.md",
+      "heading": "借阅册数"
+    },
+    "pair_id": 3
+  },
+  {
+    "id": 4,
+    "category": "直接提问",
+    "question": "收到预约到馆通知后，图书保留多久？",
+    "expected_answer": "自通知发出起保留 3 个自然日",
+    "expected_source": {
+      "file": "示例-图书馆.md",
+      "heading": "预约取书"
+    },
+    "pair_id": 4
+  },
+  {
+    "id": 5,
+    "category": "直接提问",
+    "question": "自习室预约后，最晚何时签到？",
+    "expected_answer": "预约开始后 15 分钟内签到",
+    "expected_source": {
+      "file": "示例-图书馆.md",
+      "heading": "自习室预约"
+    },
+    "pair_id": 5
+  },
+  {
+    "id": 6,
+    "category": "直接提问",
+    "question": "预约 GPU 工作站最晚何时提交申请？",
+    "expected_answer": "至少提前一个工作日，在工作日 17:00 前提交",
+    "expected_source": {
+      "file": "示例-实验室.md",
+      "heading": "预约设备"
+    },
+    "pair_id": 6
+  },
+  {
+    "id": 7,
+    "category": "直接提问",
+    "question": "首次进实验室需要完成什么？",
+    "expected_answer": "首次进场需通过安全培训并完成登记，进门时出示校园卡",
+    "expected_source": {
+      "file": "示例-实验室.md",
+      "heading": "进场登记"
+    },
+    "pair_id": 7
+  },
+  {
+    "id": 8,
+    "category": "直接提问",
+    "question": "取消设备预约至少要提前多久？",
+    "expected_answer": "至少提前 2 小时",
+    "expected_source": {
+      "file": "示例-实验室.md",
+      "heading": "取消预约"
+    },
+    "pair_id": 8
+  },
+  {
+    "id": 9,
+    "category": "直接提问",
+    "question": "实验输出允许放在哪，临时文件保留多久？",
+    "expected_answer": "输出存项目目录；临时盘文件在任务结束后保留 7 天，到期清理",
+    "expected_source": {
+      "file": "示例-实验室.md",
+      "heading": "数据与存储"
+    },
+    "pair_id": 9
+  },
+  {
+    "id": 10,
+    "category": "直接提问",
+    "question": "发现工作站冒烟时应该怎么做？",
+    "expected_answer": "立即停止操作、远离设备并联系管理员；不要尝试重启",
+    "expected_source": {
+      "file": "示例-实验室.md",
+      "heading": "设备故障"
+    },
+    "pair_id": 10
+  },
+  {
+    "id": 11,
+    "category": "换一种说法",
+    "question": "如果我今天借走一本普通书，最迟过多少天要还？",
+    "expected_answer": "满足续借条件并办理一次续借时，最迟 45 天（基本借期 30 天，续借 15 天）。",
+    "expected_source": {
+      "file": "示例-图书馆.md",
+      "heading": "借阅期限"
+    },
+    "pair_id": 1
+  },
+  {
+    "id": 12,
+    "category": "换一种说法",
+    "question": "我的书快到期了，没人排队等这本书，我能延长几次、每次多长时间？",
+    "expected_answer": "没有其他读者预约时，可以续借一次，续借期为 15 天",
+    "expected_source": {
+      "file": "示例-图书馆.md",
+      "heading": "借阅期限"
+    },
+    "pair_id": 2
+  },
+  {
+    "id": 13,
+    "category": "换一种说法",
+    "question": "我手上已经有 8 本没还，还能再拿几本普通书？",
+    "expected_answer": "可再借 2 册（上限 10 册）",
+    "expected_source": {
+      "file": "示例-图书馆.md",
+      "heading": "借阅册数"
+    },
+    "pair_id": 3
+  },
+  {
+    "id": 14,
+    "category": "换一种说法",
+    "question": "我预约的书到馆了，可以隔几天再去领吗？",
+    "expected_answer": "自通知发出起保留 3 个自然日",
+    "expected_source": {
+      "file": "示例-图书馆.md",
+      "heading": "预约取书"
+    },
+    "pair_id": 4
+  },
+  {
+    "id": 15,
+    "category": "换一种说法",
+    "question": "我占了下午 2 点的座，最晚几点前刷卡才不会被释放？",
+    "expected_answer": "最晚 14:15（预约开始后 15 分钟内签到）",
+    "expected_source": {
+      "file": "示例-图书馆.md",
+      "heading": "自习室预约"
+    },
+    "pair_id": 5
+  },
+  {
+    "id": 16,
+    "category": "换一种说法",
+    "question": "我计划周三用 GPU，假设周二正常上班，最迟周二几点前报给管理员？",
+    "expected_answer": "至少提前一个工作日，在工作日 17:00 前提交（本例周二 17:00 前）",
+    "expected_source": {
+      "file": "示例-实验室.md",
+      "heading": "预约设备"
+    },
+    "pair_id": 6
+  },
+  {
+    "id": 17,
+    "category": "换一种说法",
+    "question": "第一次去机房做实验，直接刷学生证进去可以吗？",
+    "expected_answer": "首次进场需通过安全培训并完成登记，进门时出示校园卡",
+    "expected_source": {
+      "file": "示例-实验室.md",
+      "heading": "进场登记"
+    },
+    "pair_id": 7
+  },
+  {
+    "id": 18,
+    "category": "换一种说法",
+    "question": "我约了下午 3 点的机器，临时用不上了，最迟几点前通知管理员？",
+    "expected_answer": "至少提前 2 小时（本例 13:00 前）",
+    "expected_source": {
+      "file": "示例-实验室.md",
+      "heading": "取消预约"
+    },
+    "pair_id": 8
+  },
+  {
+    "id": 19,
+    "category": "换一种说法",
+    "question": "跑完程序的结果该存到哪里？我能把临时盘当长期备份吗？",
+    "expected_answer": "输出存项目目录；临时盘文件在任务结束后保留 7 天，到期清理",
+    "expected_source": {
+      "file": "示例-实验室.md",
+      "heading": "数据与存储"
+    },
+    "pair_id": 9
+  },
+  {
+    "id": 20,
+    "category": "换一种说法",
+    "question": "机器突然有焦味还在冒烟，我需要先重启试试吗？",
+    "expected_answer": "立即停止操作、远离设备并联系管理员；不要尝试重启",
+    "expected_source": {
+      "file": "示例-实验室.md",
+      "heading": "设备故障"
+    },
+    "pair_id": 10
+  },
+  {
+    "id": 21,
+    "category": "资料无答案",
+    "question": "图书馆对逾期归还的每册图书每天收多少钱？",
+    "expected_answer": "知识库中没有足够资料回答这个问题。",
+    "expected_source": null
+  },
+  {
+    "id": 22,
+    "category": "资料无答案",
+    "question": "丢了一本普通图书要按原价的几倍赔偿？",
+    "expected_answer": "知识库中没有足够资料回答这个问题。",
+    "expected_source": null
+  },
+  {
+    "id": 23,
+    "category": "资料无答案",
+    "question": "图书馆暑假每周六几点开门？",
+    "expected_answer": "知识库中没有足够资料回答这个问题。",
+    "expected_source": null
+  },
+  {
+    "id": 24,
+    "category": "资料无答案",
+    "question": "校外访客能办借书证吗，押金多少？",
+    "expected_answer": "知识库中没有足够资料回答这个问题。",
+    "expected_source": null
+  },
+  {
+    "id": 25,
+    "category": "资料无答案",
+    "question": "图书馆提供哪几个付费期刊数据库？",
+    "expected_answer": "知识库中没有足够资料回答这个问题。",
+    "expected_source": null
+  },
+  {
+    "id": 26,
+    "category": "资料无答案",
+    "question": "实验室 GPU 工作站具体是什么型号，有多少显存？",
+    "expected_answer": "知识库中没有足够资料回答这个问题。",
+    "expected_source": null
+  },
+  {
+    "id": 27,
+    "category": "资料无答案",
+    "question": "实验室管理员的手机号是多少？",
+    "expected_answer": "知识库中没有足够资料回答这个问题。",
+    "expected_source": null
+  },
+  {
+    "id": 28,
+    "category": "资料无答案",
+    "question": "GPU 工作站每小时收费多少？",
+    "expected_answer": "知识库中没有足够资料回答这个问题。",
+    "expected_source": null
+  },
+  {
+    "id": 29,
+    "category": "资料无答案",
+    "question": "实验室哪天会新增深度学习服务器？",
+    "expected_answer": "知识库中没有足够资料回答这个问题。",
+    "expected_source": null
+  },
+  {
+    "id": 30,
+    "category": "资料无答案",
+    "question": "实验室安全培训的补考时间是什么时候？",
+    "expected_answer": "知识库中没有足够资料回答这个问题。",
+    "expected_source": null
+  },
+  {
+    "id": 31,
+    "category": "多来源综合",
+    "question": "我已经借了 9 本普通书，还想借两本，其中一本希望借 45 天。按现有规则，我现在最多还能借几本，借到 45 天需要满足什么条件？",
+    "expected_answer": "还能借 1 册。基本借期 30 天，无其他读者预约且办理一次 15 天续借，才可到 45 天。",
+    "expected_sources": [
+      {
+        "file": "示例-图书馆.md",
+        "heading": "借阅册数"
+      },
+      {
+        "file": "示例-图书馆.md",
+        "heading": "借阅期限"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "category": "多来源综合",
+    "question": "我周三要第一次去实验室用 GPU，周二是工作日。我应该何时提交申请，首次进场前还要做哪些准备？",
+    "expected_answer": "周二 17:00 前提交申请，并注明课程或项目名称及使用时段。首次进场须通过安全培训、完成登记并出示校园卡。",
+    "expected_sources": [
+      {
+        "file": "示例-实验室.md",
+        "heading": "预约设备"
+      },
+      {
+        "file": "示例-实验室.md",
+        "heading": "进场登记"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "category": "多来源综合",
+    "question": "我约了下午 3 点的 GPU 和下午 3 点的自习座。GPU 不用了，但我还要去自习。两件事分别最晚什么时候处理？",
+    "expected_answer": "最晚 13:00 通知管理员取消 GPU 预约；自习座应在 15:15 前刷校园卡签到。",
+    "expected_sources": [
+      {
+        "file": "示例-实验室.md",
+        "heading": "取消预约"
+      },
+      {
+        "file": "示例-图书馆.md",
+        "heading": "自习室预约"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "category": "多来源综合",
+    "question": "我打算把实验结果留到任务结束 8 天后再用，当时机器又出现了焦味。应怎样处理机器，结果应存在哪里？",
+    "expected_answer": "立即停止操作、远离设备并联系管理员，不要重启。结果应存到项目目录，临时盘在任务结束 7 天后清理。",
+    "expected_sources": [
+      {
+        "file": "示例-实验室.md",
+        "heading": "设备故障"
+      },
+      {
+        "file": "示例-实验室.md",
+        "heading": "数据与存储"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "category": "多来源综合",
+    "question": "我收到预约图书到馆通知，打算第四个自然日才去领，手头又已有 10 册普通图书没还。我的计划分别碰到哪两条限制？",
+    "expected_answer": "预约只保留 3 个自然日，第四天超过保留期。10 册已达借阅上限，需要先归还以释放额度。",
+    "expected_sources": [
+      {
+        "file": "示例-图书馆.md",
+        "heading": "预约取书"
+      },
+      {
+        "file": "示例-图书馆.md",
+        "heading": "借阅册数"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "category": "多来源综合",
+    "question": "我需要在 GPU 上跑项目，并把输出留到两周后交作业。预约申请应写什么，输出应该存到哪里，为什么？",
+    "expected_answer": "注明课程或项目名称及使用时段。输出存到项目目录，临时盘任务结束后只保留 7 天。",
+    "expected_sources": [
+      {
+        "file": "示例-实验室.md",
+        "heading": "预约设备"
+      },
+      {
+        "file": "示例-实验室.md",
+        "heading": "数据与存储"
+      }
+    ]
+  }
+]
